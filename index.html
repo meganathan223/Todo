@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="todo-container">
+      <h2 class="title">Todo 📝</h2>
+
+      <div class="todo-header">
+        <input type="text" placeholder="Add new task..." class="task-inp" />
+        <button class="add-btn">Add</button>
+      </div>
+
+      <div class="todo-main">
+        <h4><i class="fa-solid fa-list-check"></i> Todo List</h4>
+        <ul class="todo-list">
+          <li>
+            <div class="text-box">
+              <i class="fa-regular fa-circle checked"></i>
+              <p class="task-text">html css js</p>
+            </div>
+            <i class="fa-solid fa-xmark remove"></i>
+          </li>
+          <li>
+            <div class="text-box">
+              <i class="fa-regular fa-circle checked"></i>
+              <p class="task-text">React js</p>
+            </div>
+            <i class="fa-solid fa-xmark remove"></i>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <script src="sctipt.js"></script>
+  </body>
+</html>
